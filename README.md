@@ -1,4 +1,4 @@
-# 🎰 Blackjack Monte Carlo Simulation
+# Blackjack Monte Carlo Simulation
 
 This project implements a **Monte Carlo simulation of Blackjack** to compare different playing strategies.
 It was developed as part of a **university programming and simulation project**.
@@ -7,7 +7,7 @@ The goal is to evaluate how simple heuristics perform compared to a simplified v
 
 ---
 
-## 📌 Features
+## Features
 - Complete Blackjack game engine (player vs dealer)
 - Infinite deck (sampling with replacement)
 - Multiple strategies implemented
@@ -17,7 +17,7 @@ The goal is to evaluate how simple heuristics perform compared to a simplified v
 
 ---
 
-## 🧠 Implemented Strategies
+## Implemented Strategies
 - **RandomPolicy** – Player randomly decides to hit or stand  
 - **ThresholdPolicy (17)** – Player hits until total ≥ 17  
 - **ThresholdPolicy (16)** – Player hits until total ≥ 16  
@@ -25,7 +25,7 @@ The goal is to evaluate how simple heuristics perform compared to a simplified v
 
 ---
 
-## ⚙️ Rules & Assumptions
+## Rules & Assumptions
 - Infinite deck (no card counting)
 - Dealer stands on soft 17 (S17)
 - Blackjack payout: 3:2
@@ -49,16 +49,16 @@ Simtools-Project/
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
-## 1️⃣ Install requirements
+## Install requirements
 ```bash
 pip install -r requirements.txt
 python main.py
 python diagram.py
 python histogram.py
 ```
-## 📊 Results & Visualizations
+## Results & Visualizations
 
 ### Strategy Outcome Rates
 ![Outcome Rates](/diagram_outcome_rates.png)
@@ -73,13 +73,13 @@ The diagrams show that:
 
 ---
 
-## 📈 Monte Carlo Method
+## Monte Carlo Method
 
 Monte Carlo simulation is used to approximate expected outcomes by simulating a large number of independent games.
 
 ---
 
-## 📝 Conclusion
+## Conclusion
 
 The simulation demonstrates that:
 - Simple heuristics already outperform random play
@@ -87,13 +87,13 @@ The simulation demonstrates that:
 
 ---
 
-## 👥 Authors
+## Authors
 
 - Temirlan Anarkulov  
 - Christian Heusler  
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes only.
