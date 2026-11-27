@@ -4,9 +4,8 @@ from dataclasses import dataclass
 from typing import List, Tuple, Protocol
 
 
-# ----------------------------
+
 # Cards / Hand logic
-# ----------------------------
 
 RANKS = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"]
 
@@ -67,9 +66,8 @@ class Hand:
         return self.total > 21
 
 
-# ----------------------------,
 # Deck (infinite shoe)
-# ----------------------------
+
 
 class InfiniteDeck:
     """
@@ -84,9 +82,8 @@ class InfiniteDeck:
         return self.rng.choice(RANKS)
 
 
-# ----------------------------
 # Policies / Strategies
-# ----------------------------
+
 
 class Policy(Protocol):
     """Strategy interface: implement decide() to return 'hit' or 'stand'."""
@@ -150,9 +147,9 @@ class BasicStrategyPolicy:
         return "hit"
 
 
-# ----------------------------
+
 # Game / Rules
-# ----------------------------
+
 
 @dataclass
 class Rules:
@@ -244,9 +241,8 @@ class BlackjackGame:
                           player.total, dealer.total, False, False, False, False)
 
 
-# ----------------------------
+
 # Simulation / Metrics
-# ----------------------------
 
 @dataclass
 class Summary:
@@ -305,9 +301,9 @@ def print_summary(policy_name: str, s: Summary) -> None:
     print(f"Average profit per game: {s.profit_avg:.5f}")
 
 
-# ----------------------------
+
 # Main
-# ----------------------------
+
 
 def main() -> None:
     """Run the simulation for multiple strategies and print comparable results."""
