@@ -15,10 +15,8 @@ from main import (
     simulate,
 )
 
-
-# ----------------------------
 # Plotting helpers
-# ----------------------------
+
 
 def plot_outcome_rates(
     policies: List[Policy],
@@ -88,9 +86,8 @@ def plot_average_profit(
     plt.close()
 
 
-# ----------------------------
 # Main
-# ----------------------------
+
 
 def main() -> None:
     """
